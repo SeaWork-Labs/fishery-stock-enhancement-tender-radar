@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "渔业增殖放流招投标商机雷达"
+display_name_en: "Fishery Stock Enhancement Tender Radar"
+short_description: "渔业执法装备招中标快查，核验装备参数、船艇性能和金额口径"
+description: "查询渔业执法装备采购、执法船艇、无人机、执法车辆、取证设备、通信定位、视频监控及信息化平台相关招中标线索。默认全国近30天第1页，按需核验装备类型、数量、技术参数、续航、通信、定位、取证、船艇性能、车辆配置、安装调试、培训、维保、验收和金额口径。区分渔政执法、海洋综合执法、渔港监管、水上巡查和执法信息化项目。不把普通渔船、养殖设施、民用安防或无明确渔业执法任务的通用装备采购默认归入。分析默认近6个月并披露样本边界，不补造装备参数、价格、工期或中标结论。"
+default_prompt: "使用 $fishery-stock-enhancement-tender-radar 查询渔业执法装备招投标商机，默认全国近30天第1页，并按需核验装备类型、技术参数、安装调试、维保、验收和金额口径。"
+examples_zh:
+- "查询广东近30天渔业增殖放流招投标商机，先展示第1页，并按苗种采购、河湖水库放流、海洋牧场和效果评估项目分类。"
+- "核验我提供的渔业增殖放流公告，整理放流品种、规格、数量、苗种来源、检验检疫、运输暂养、放流区域、放流时间、监测评估和价格口径。"
+- "分析渔业增殖放流招中标情况，未指定时间时默认近6个月，区分海洋牧场、河湖水库、资源修复、珍稀水生生物保护和放流服务项目，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find fishery stock-enhancement tenders in Guangdong from the past 30 days, starting with page one and grouping fry procurement, river and reservoir releases, marine ranching, and evaluation projects."
+- "Check my fishery stock-enhancement notice for species, specifications, quantities, fry source, inspection, transport, release area and timing, monitoring, evaluation, and price basis."
+- "Analyze fishery stock-enhancement tenders and awards, defaulting to the past six calendar months when unspecified, separating marine ranching, rivers and reservoirs, resource restoration, aquatic wildlife protection, and release services while disclosing coverage and price comparability limits."
+interface:
+  display_name: "渔业增殖放流招投标商机雷达"
+  short_description: "渔业执法装备招中标快查，核验装备参数、船艇性能和金额口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $fishery-stock-enhancement-tender-radar 查询渔业执法装备招投标商机，默认全国近30天第1页，并按需核验装备类型、技术参数、安装调试、维保、验收和金额口径。"
